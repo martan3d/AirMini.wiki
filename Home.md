@@ -2,4 +2,3 @@ AirMini is an Airwire to battery power DCC interface using the Arduino ProMini. 
 
 This project contains the harware design for the board, a source for a kit of parts and a set of software libraries to intercept and decode the DCC messages coming in from the Airwire Transmitter.
 
-I chose the ProMini because it is available from many vendors and has a very large support base.
