@@ -4,3 +4,4 @@ This project contains the harware design for the board, a source for a kit of pa
 
 This is the logic side of the DCC driver, it produces a logic level DCC compliant stream. To drive the decoder you will need a DCC amplifier to boost the signal up to about 15v. Schematics and kits are included in this project for that as well.
 
+
